@@ -35,14 +35,17 @@ interface Props {
   posts: Post[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, viewMoreHref, viewMoreLabel, posts } = Astro.props;
 ---
 
 <section class="JournalCardGrid " g-component="JournalCardGrid" g-options="null">
   <header class="JournalCardGrid__header">
     <div class="BlinkingTitle " g-component="BlinkingTitle" g-options="null">
-      <h2 class="BlinkingTitle__title">{title}</h2>
-      <a href={viewMoreHref} class="BlinkingTitle__link">{viewMoreLabel}</a>
+      <h2 class="BlinkingTitle__title">{tc(title)}</h2>
+      <a href={viewMoreHref} class="BlinkingTitle__link">{tc(viewMoreLabel)}</a>
     </div>
   </header>
   <ul class="JournalCardGrid__cards">
@@ -86,7 +89,7 @@ const { title, viewMoreHref, viewMoreLabel, posts } = Astro.props;
               )}
 
               <h2 class="JournalCard__title">
-                <a href={post.href}>{post.title}</a>
+                <a href={post.href}>{tc(post.title)}</a>
               </h2>
             </div>
           </div>
@@ -95,6 +98,6 @@ const { title, viewMoreHref, viewMoreLabel, posts } = Astro.props;
     ))}
   </ul>
   <p class="JournalCardGrid__view-more">
-    <a href={viewMoreHref} class="JournalCardGrid__link">{viewMoreLabel}</a>
+    <a href={viewMoreHref} class="JournalCardGrid__link">{tc(viewMoreLabel)}</a>
   </p>
 </section>

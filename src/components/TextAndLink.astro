@@ -9,17 +9,20 @@ interface Props {
 	linkTarget?: string;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { modifier = '', html, linkText, linkHref, linkTarget = '' } = Astro.props;
 ---
 
 <section class={`TextAndLink  ${modifier}`} g-component="TextAndLink" g-options="null">
 
 	<div class="TextAndLink__text">
-		<Fragment set:html={html} />
+		<Fragment set:html={tc(html)} />
 	</div>
 
 	{linkText && (
-		<a href={linkHref} target={linkTarget} class="TextAndLink__link">{linkText}</a>
+		<a href={linkHref} target={linkTarget} class="TextAndLink__link">{tc(linkText)}</a>
 	)}
 
 </section>

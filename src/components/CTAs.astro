@@ -43,12 +43,15 @@ interface Props {
   cards: Card[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, cards } = Astro.props;
 ---
 
 <section class="CTAs " g-component="CTAs" g-options="[]">
 
-	{title && <h2 class="CTAs__title">{title}</h2>}
+	{title && <h2 class="CTAs__title">{tc(title)}</h2>}
 
 	<div class="CTAs__inner">
 		{cards.map((card) => (

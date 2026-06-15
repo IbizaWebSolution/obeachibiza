@@ -28,6 +28,9 @@ interface Props {
   tags?: Tag[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { picture, date, author, href, title, tags = [] } = Astro.props;
 ---
 
@@ -49,7 +52,7 @@ const { picture, date, author, href, title, tags = [] } = Astro.props;
 
     <a href={href} class="JournalHero__link">
       {/* h1: único título de nivel 1 del blog (la clase define la tipografía) */}
-      <h1 class="JournalHero__title">{title}</h1>
+      <h1 class="JournalHero__title">{tc(title)}</h1>
     </a>
     {tags.length > 0 && (
       <ul class="JournalHero__tags">

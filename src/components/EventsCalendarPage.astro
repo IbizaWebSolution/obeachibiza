@@ -40,6 +40,9 @@ interface Props {
 	};
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { heroTitle, heroImage, introHtml, embed, explore } = Astro.props;
 
 const heroOptions = JSON.stringify({ introAnimation: false, countdownDate: "" });
@@ -85,10 +88,10 @@ const simpleCardOptions = JSON.stringify({
 
 		<div class="HeroCTA__inner tm">
 			<div class="HeroCTA__media">
-				<img width={heroImage.width} height={heroImage.height} src={heroImage.src} class="attachment-full size-full wp-post-image" alt={heroImage.alt || heroTitle} decoding="async" fetchpriority="high" data-pin-nopin="nopin">
+				<img width={heroImage.width} height={heroImage.height} src={heroImage.src} class="attachment-full size-full wp-post-image" alt={heroImage.alt || tc(heroTitle)} decoding="async" fetchpriority="high" data-pin-nopin="nopin">
 			</div>
 			<div class="HeroCTA__content" g-ref="animElem">
-				<h1 class="HeroCTA__title">{heroTitle}</h1>
+				<h1 class="HeroCTA__title">{tc(heroTitle)}</h1>
 				<div class="HeroCTA__banner_logo">
 				</div>
 
@@ -96,7 +99,7 @@ const simpleCardOptions = JSON.stringify({
 		</div>
 	</section>
 	<div class="container">
-		<h2><Fragment set:html={introHtml} /></h2>
+		<h2><Fragment set:html={tc(introHtml)} /></h2>
 	</div>
 	<section class="HtmlScriptEmbed " g-component="HtmlScriptEmbed" g-options="null">
 
@@ -116,7 +119,7 @@ const simpleCardOptions = JSON.stringify({
 
 	<section class="CardsRow " g-options="null" data-identifier={explore.identifier} g-component="CardsRow">
 		<header class="CardsRow__header">
-			<h3 class="CardsRow__title">{explore.title}</h3>
+			<h3 class="CardsRow__title">{tc(explore.title)}</h3>
 
 			<div class="CardsRow__header-right">
 				<nav class="CardsRow__carousel-nav is-start" g-ref="nav">
@@ -149,7 +152,7 @@ const simpleCardOptions = JSON.stringify({
 								<div class="SimpleCard__tags">
 								</div>
 								<div class="SimpleCard__title">
-									<p>{card.title}</p>
+									<p>{tc(card.title)}</p>
 								</div>
 							</a>
 

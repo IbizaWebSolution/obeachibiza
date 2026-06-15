@@ -31,15 +31,18 @@ interface Props {
   categories: Category[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, categories } = Astro.props;
 ---
 
 <section class="PositionsListings " g-component="PositionsListings" g-options="null">
-	<h2 class="PositionsListings__title">{title}</h2>
+	<h2 class="PositionsListings__title">{tc(title)}</h2>
 	{categories.map((category) => (
 		<div class="PositionsListings__category" g-ref="slider" data-identifier={category.identifier}>
 			<div class="PositionsListings__category__header">
-				<h3 class="PositionsListings__category__title">{category.title}</h3>
+				<h3 class="PositionsListings__category__title">{tc(category.title)}</h3>
 				<nav class="PositionsListings__carousel-nav is-start js-nav">
 					<ul class="PositionsListings__carousel-nav-list">
 						<li class="PositionsListings__carousel-nav-item">

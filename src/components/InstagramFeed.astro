@@ -12,13 +12,16 @@ interface Props {
   followLabel: string;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, followHref, followLabel } = Astro.props;
 ---
 
 <section class="InstagramFeed " g-component="InstagramFeed" g-options="null">
   <header class="InstagramFeed__header">
-    <h2 class="InstagramFeed__header__title">{title}</h2>
-    <a href={followHref} class="InstagramFeed__footer__link">{followLabel}</a>
+    <h2 class="InstagramFeed__header__title">{tc(title)}</h2>
+    <a href={followHref} class="InstagramFeed__footer__link">{tc(followLabel)}</a>
   </header>
 
   <div id="sb_instagram" class="sbi sbi_width_resp">

@@ -17,6 +17,9 @@ interface Props {
   contentHtml?: string;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { image, title, link, subtitleHtml, contentTitle, contentHtml } = Astro.props;
 ---
 
@@ -38,26 +41,26 @@ const { image, title, link, subtitleHtml, contentTitle, contentHtml } = Astro.pr
 		)}
 		<header class="[ DetailCard__header ]">
 			<div class="[ DetailCard__header__title ]">
-				<h2>{title}</h2>
+				<h2>{tc(title)}</h2>
 				{link && (
 					<a href={link.href} target={link.target ?? ''} class="[ DetailCard__header__link ]">
-						{link.label}
+						{tc(link.label)}
 					</a>
 				)}
 			</div>
 			{subtitleHtml && (
 				<div class="[ DetailCard__header__subtitle ]">
-					<Fragment set:html={subtitleHtml} />
+					<Fragment set:html={tc(subtitleHtml)} />
 				</div>
 			)}
 		</header>
 	</div>
 	{(contentTitle || contentHtml) && (
 		<div class="[ DetailCard__content ]">
-			{contentTitle && <h3 class="[ DetailCard__content__title ]">{contentTitle}</h3>}
+			{contentTitle && <h3 class="[ DetailCard__content__title ]">{tc(contentTitle)}</h3>}
 			{contentHtml && (
 				<div class="[ DetailCard__content__body ]">
-					<Fragment set:html={contentHtml} />
+					<Fragment set:html={tc(contentHtml)} />
 				</div>
 			)}
 		</div>

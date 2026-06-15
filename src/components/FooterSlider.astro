@@ -25,6 +25,9 @@ interface Props {
   slides: Slide[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { slides } = Astro.props;
 
 // g-options del Carousel tal cual el original (cellCount depende del nº de slides).
@@ -70,18 +73,18 @@ const slideOptions = JSON.stringify({ someOption: 'value', transition: 'grow' })
                   src={slide.image.src}
                   width={slide.image.width}
                   height={slide.image.height}
-                  alt={slide.image.alt || slide.title}
+                  alt={slide.image.alt || tc(slide.title)}
                   loading="lazy"
                 />
               </div>
             </div>
           </div>
           <div class="Slide__right">
-            <div class="Slide__label">{slide.label}</div>
+            <div class="Slide__label">{tc(slide.label)}</div>
 
-            <h4 class="Slide__title" aria-level="3">{slide.title}</h4>
+            <h4 class="Slide__title" aria-level="3">{tc(slide.title)}</h4>
 
-            <a href={slide.button.href} class="button">{slide.button.label}</a>
+            <a href={slide.button.href} class="button">{tc(slide.button.label)}</a>
           </div>
         </div>
       ))}

@@ -12,6 +12,9 @@ interface Props {
   minHeight?: string;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, text, minHeight = '520px' } = Astro.props;
 ---
 
@@ -19,7 +22,7 @@ const { title, text, minHeight = '520px' } = Astro.props;
   <div class="ComingSoon__inner">
     <span class="ComingSoon__badge">Próximamente</span>
     {/* aria-level=2: sigue al h1 de la página sin saltos (a11y heading-order); la etiqueta h3 se mantiene porque el CSS estiliza por tag */}
-    <h3 class="ComingSoon__title" aria-level="2">{title}</h3>
-    <p class="ComingSoon__text">{text}</p>
+    <h3 class="ComingSoon__title" aria-level="2">{tc(title)}</h3>
+    <p class="ComingSoon__text">{tc(text)}</p>
   </div>
 </div>

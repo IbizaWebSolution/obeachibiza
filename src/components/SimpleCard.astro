@@ -36,6 +36,9 @@ interface Props {
   titleHtml: string;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const {
   modifiers = '',
   href,
@@ -45,12 +48,13 @@ const {
   titleHtml,
 } = Astro.props;
 
+const titleHtmlT = tc(titleHtml);
 // alt descriptivo: si el dato viene vacío, se deriva del título de la tarjeta
-const imageAlt = image?.alt || titleHtml.replace(/<[^>]*>/g, '').trim();
+const imageAlt = image?.alt || titleHtmlT.replace(/<[^>]*>/g, '').trim();
 ---
 
 <div class={`SimpleCard  ${modifiers}`} g-component="SimpleCard" g-options={JSON.stringify(options)}>
-	<a href={href} class="SimpleCard__link" data-cursor-text={cursorText}>
+	<a href={href} class="SimpleCard__link" data-cursor-text={tc(cursorText)}>
 
 		{image && (
 			<div class="SimpleCard__image intrinsic-image" style={image.style}>
@@ -61,7 +65,7 @@ const imageAlt = image?.alt || titleHtml.replace(/<[^>]*>/g, '').trim();
 		<div class="SimpleCard__tags">
 					</div>
 					<div class="SimpleCard__title">
-				<Fragment set:html={titleHtml} />
+				<Fragment set:html={titleHtmlT} />
 							</div>
 			</a>
 

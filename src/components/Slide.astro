@@ -17,6 +17,9 @@ interface Props {
   credit?: string;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { options = null, image, label, title, description, credit } = Astro.props;
 ---
 
@@ -42,22 +45,22 @@ const { options = null, image, label, title, description, credit } = Astro.props
 	<div class="Slide__right">
 		{label && (
 			<div class="Slide__label">
-				{label}
+				{tc(label)}
 			</div>
 		)}
 		{title && (
 			<h4 class="Slide__title" aria-level="3">
-				{title}
+				{tc(title)}
 			</h4>
 		)}
 		{description && (
 			<p class="Slide__description">
-				{description}
+				{tc(description)}
 			</p>
 		)}
 		{credit && (
 			<h5 class="Slide__credit" aria-level="4">
-				{credit}
+				{tc(credit)}
 			</h5>
 		)}
 	</div>

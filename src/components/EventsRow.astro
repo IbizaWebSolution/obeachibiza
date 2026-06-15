@@ -30,6 +30,9 @@ interface Props {
   events: EventCard[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, identifier, viewAllHref, viewAllText = 'View All', events } = Astro.props;
 
 const carouselOptions = {
@@ -60,7 +63,7 @@ const defaultCardOptions = { someOption: 'value', transition: 'grow' };
 
 <section class="EventsRow " g-options="null" g-component="EventsRow" data-identifier={identifier}>
 	<header class="EventsRow__header">
-		<h3 class="EventsRow__title">{title}</h3>
+		<h3 class="EventsRow__title">{tc(title)}</h3>
 
 		<div class="EventsRow__header-right">
 
@@ -75,7 +78,7 @@ const defaultCardOptions = { someOption: 'value', transition: 'grow' };
 				</li>
 			</ul>
 		</nav>
-		{viewAllHref && <a href={viewAllHref} class="button">{viewAllText}</a>}
+		{viewAllHref && <a href={viewAllHref} class="button">{tc(viewAllText)}</a>}
 		</div>
 	</header>
 
@@ -108,7 +111,7 @@ const defaultCardOptions = { someOption: 'value', transition: 'grow' };
 							{event.label ?? ''}
 						</div>
 						<h4 class="Card__title">
-							{event.title}
+							{tc(event.title)}
 						</h4>
 					</a>
 				</div>

@@ -44,6 +44,9 @@ interface Props {
   cards: Card[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { title, identifier, cards } = Astro.props;
 
 const carouselOptions = {
@@ -72,7 +75,7 @@ const carouselOptions = {
 
 <section class="CardsRow " g-options="null" data-identifier={identifier} g-component="CardsRow">
 	<header class="CardsRow__header">
-		<h3 class="CardsRow__title">{title}</h3>
+		<h3 class="CardsRow__title">{tc(title)}</h3>
 
 		<div class="CardsRow__header-right">
 				<nav class="CardsRow__carousel-nav is-start" g-ref="nav">

@@ -1,4 +1,6 @@
 ---
+import { useContent } from '../i18n/content';
+
 interface PictureSource {
   /** Media query del <source>, p. ej. "(min-aspect-ratio: 10/5)". Omitir en el último source. */
   media?: string;
@@ -75,8 +77,11 @@ const {
 
 const TitleTag = titleTag;
 
+const tc = useContent(Astro.currentLocale);
+const titleHtmlT = tc(titleHtml);
+
 // alt descriptivo: si el dato viene vacío, se deriva del título del hero
-const titleText = titleHtml.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+const titleText = titleHtmlT.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 
 const sectionClasses = [
   'HeroCTA',
@@ -99,7 +104,7 @@ const videoOptions = JSON.stringify({
   playInViewport: true,
 });
 const marqueeOptions = JSON.stringify({ someOption: 'value', transition: 'grow' });
-const marqueeItems = marqueeText ? Array.from({ length: 17 }, () => marqueeText) : [];
+const marqueeItems = marqueeText ? Array.from({ length: 17 }, () => tc(marqueeText)) : [];
 ---
 
 <section
@@ -153,11 +158,11 @@ const marqueeItems = marqueeText ? Array.from({ length: 17 }, () => marqueeText)
       )}
     </div>
     <div class="HeroCTA__content" g-ref="animElem">
-      {titleHtml && <TitleTag class="HeroCTA__title"><Fragment set:html={titleHtml} /></TitleTag>}
+      {titleHtml && <TitleTag class="HeroCTA__title"><Fragment set:html={titleHtmlT} /></TitleTag>}
       <div class="HeroCTA__banner_logo">
         {bannerLogo && <img src={bannerLogo.src} alt={bannerLogo.alt ?? 'Banner Logo'} />}
         {button && (
-          <a href={button.href} class="button">{button.label}</a>
+          <a href={button.href} class="button">{tc(button.label)}</a>
         )}
       </div>
     </div>

@@ -23,6 +23,9 @@ interface Props {
 	links: CalendarLink[];
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const { iframe, headerTitle, headerSubtitle, bodyHtml, links } = Astro.props;
 ---
 <section class="RestaurantBookingCalendar " g-component="RestaurantBookingCalendar" g-options="null">
@@ -36,17 +39,17 @@ const { iframe, headerTitle, headerSubtitle, bodyHtml, links } = Astro.props;
 	</div>
 	<div class="RestaurantBookingCalendar__text">
 		<header class="RestaurantBookingCalendar__header">
-			<h4 aria-level="3">{headerTitle}</h4>
-			<p>{headerSubtitle}</p>
+			<h4 aria-level="3">{tc(headerTitle)}</h4>
+			<p>{tc(headerSubtitle)}</p>
 		</header>
 		<div class="RestaurantBookingCalendar__body">
-			<Fragment set:html={bodyHtml} />
+			<Fragment set:html={tc(bodyHtml)} />
 		</div>
 		<footer class="RestaurantBookingCalendar__footer">
 			<ul class="RestaurantBookingCalendar__links">
 				{links.map((link) => (
 					<li class={`RestaurantBookingCalendar__link RestaurantBookingCalendar__link--${link.modifier}`}>
-						<a href={link.href} target={link.newTab ? "_blank" : undefined}>{link.label}</a>
+						<a href={link.href} target={link.newTab ? "_blank" : undefined}>{tc(link.label)}</a>
 					</li>
 				))}
 			</ul>

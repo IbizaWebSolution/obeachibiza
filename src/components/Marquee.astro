@@ -10,6 +10,9 @@ interface Props {
   repeat?: number;
 }
 
+import { useContent } from '../i18n/content';
+const tc = useContent(Astro.currentLocale);
+
 const {
   modifier = 'Marquee--default',
   options = { someOption: 'value', transition: 'grow' },
@@ -17,18 +20,19 @@ const {
   repeat = 8,
 } = Astro.props;
 
+const htmlT = tc(html);
 const items = Array.from({ length: repeat });
 ---
 
 <div class={`Marquee ${modifier} `} g-component="Marquee" g-options={JSON.stringify(options)}>
 	<div class="Marquee__content">
 		{items.map(() => (
-			<div class="Marquee__text"><Fragment set:html={html} /></div>
+			<div class="Marquee__text"><Fragment set:html={htmlT} /></div>
 		))}
 	</div>
 	<div aria-hidden="true" class="Marquee__content">
 		{items.map(() => (
-			<div class="Marquee__text"><Fragment set:html={html} /></div>
+			<div class="Marquee__text"><Fragment set:html={htmlT} /></div>
 		))}
 	</div>
 </div>
