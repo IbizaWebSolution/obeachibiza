@@ -91,10 +91,8 @@ const alternates = locales.map((code) => ({
 }));
 const ogImage = new URL('/media/videos/posters/poster-1704537394.jpg', site).href;
 
-// clases de body del WP original, sin las que gestionaba GSAP/JS
-const bodyClasses = [...new Set(`not-admin has-blocks ${bodyClass}`.split(/\s+/))]
-  .filter((c) => c && c !== 'gasp-loading')
-  .join(' ');
+// clases de body (ya depuradas en pages-meta: solo las que el CSS/JS usan)
+const bodyClasses = [...new Set(bodyClass.split(/\s+/))].filter(Boolean).join(' ');
 ---
 
 <!doctype html>
