@@ -1,22 +1,137 @@
 /* ==========================================================================
    CAPA DE REDISEÑO (staging) — SOLO ESTILO, cargada en último lugar.
-   Objetivo: una web más limpia, que "respire" más, con heroes de título
-   centrado, vídeo/imagen con scrim para legibilidad y CTAs con fondo.
-   No cambia contenido, markup ni lógica: solo reglas CSS de presentación.
+   Objetivo: una web mucho más limpia y refinada, con elementos más pequeños
+   y mucho más aire ("que respire"). Se mantienen ESTRUCTURA y COLORES de marca
+   (#ffa400 naranja, melocotón #fdd39a, neutros). Solo reglas de presentación.
    ========================================================================== */
 
+:root {
+  --rd-ink: #1f1f1f;        /* texto principal, un punto más oscuro y limpio */
+  --rd-muted: #6c6c6c;      /* texto secundario */
+  --rd-line: #ececec;       /* líneas/bordes sutiles */
+  --rd-accent: #ffa400;     /* naranja de marca (sin cambios) */
+  --rd-radius: 16px;
+  --rd-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --rd-shadow-hover: 0 16px 44px rgba(0, 0, 0, 0.10);
+}
+
 /* --------------------------------------------------------------------------
-   1) HEROES / BANNERS — título centrado en el centro de la imagen
-   Los banners principales venían con el título abajo a la izquierda
-   (HeroCTA--y-bottom / x-left). Se centran vertical y horizontalmente.
+   0) BASE — texto un poco más fino y legible, render más nítido
    -------------------------------------------------------------------------- */
-/* El banner ocupa una altura generosa; la imagen/vídeo va de fondo y el
-   título+CTA se superponen centrados (overlay absoluto, robusto frente a la
-   maquetación block/grid heredada del tema). */
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  color: var(--rd-ink);
+}
+
+/* --------------------------------------------------------------------------
+   1) TIPOGRAFÍA — escala más pequeña y refinada (el tema usaba tamaños enormes)
+   "Soy fan de las cosas más pequeñas": títulos contenidos, con más aire entre
+   líneas y un sutil tracking. Se mantiene la familia tipográfica del tema.
+   -------------------------------------------------------------------------- */
+
+/* Títulos de hero / display (hero, "POOL PARTIES PERFECTED", "BOOK A BED…") */
+.HeroCTA__title {
+  font-size: clamp(28px, 3.6vw, 50px) !important;
+  line-height: 1.06 !important;
+  letter-spacing: 0.03em !important;
+}
+
+/* Título del slider de testimonios (venía a 80px) */
+.Slide__title {
+  font-size: clamp(26px, 3vw, 42px) !important;
+  letter-spacing: 0.005em !important;
+}
+
+/* Títulos grandes de tarjeta y de bloque editorial */
+.Card__title {
+  font-size: clamp(19px, 1.7vw, 26px) !important;
+  line-height: 1.12 !important;
+}
+.DetailCard__header__title,
+.CTAPullout__title,
+.EventPullout__title,
+.PositionsPullout__title {
+  font-size: clamp(22px, 2.1vw, 30px) !important;
+  line-height: 1.12 !important;
+}
+.InstagramFeed__header__title,
+.BlinkingTitle__title,
+.JournalHero__title,
+.PositionsListings__title,
+.PositionsListings__category__title {
+  font-size: clamp(22px, 2.4vw, 34px) !important;
+  line-height: 1.1 !important;
+}
+
+/* Etiquetas/encabezados pequeños: más tracking para un aire editorial limpio */
+.CardsRow__title,
+.EventsRow__title,
+.CTAs__title,
+.Slide__label,
+.Slide__credit {
+  letter-spacing: 0.16em !important;
+}
+
+/* Cuerpo de texto: más interlineado y medida cómoda */
+p,
+li {
+  line-height: 1.7;
+}
+
+/* --------------------------------------------------------------------------
+   2) AIRE / RITMO VERTICAL — el corazón del "que respire"
+   Separaciones generosas entre secciones y dentro de los bloques.
+   -------------------------------------------------------------------------- */
+.CardsRow,
+.EventsRow,
+.CTAs,
+.DetailCardGrid,
+.JournalCardGrid,
+.InstagramFeed,
+.PositionsListings,
+.TextAndLink,
+.RestaurantBookingCalendar,
+.ImageRow {
+  margin-top: clamp(56px, 8vw, 130px) !important;
+  margin-bottom: clamp(56px, 8vw, 130px) !important;
+}
+
+/* Cabeceras de fila: más separación respecto a las tarjetas */
+.CardsRow__header,
+.EventsRow__header {
+  margin-bottom: clamp(24px, 3vw, 48px) !important;
+}
+
+/* Texto editorial introductorio con más aire */
+.TextAndLink__text {
+  line-height: 1.8;
+}
+
+/* Bloques de texto largo (legales, etc.) que respiran */
+.PageWithSideMenu__content,
+.RestaurantBookingCalendar__body,
+.body_copy {
+  line-height: 1.8;
+}
+.PageWithSideMenu__content p,
+.RestaurantBookingCalendar__body p,
+.body_copy p {
+  margin-bottom: 1.25em;
+}
+.PageWithSideMenu__content h2,
+.PageWithSideMenu__content h3 {
+  margin-top: 1.8em;
+  margin-bottom: 0.5em;
+}
+
+/* --------------------------------------------------------------------------
+   3) HEROES / BANNERS — imagen de fondo + título centrado y aireado
+   -------------------------------------------------------------------------- */
 .HeroCTA--y-bottom .HeroCTA__inner {
   position: relative;
-  min-height: 62vh;
-  height: 62vh;
+  min-height: 60vh;
+  height: 60vh;
 }
 .HeroCTA--y-bottom .HeroCTA__media {
   position: absolute !important;
@@ -34,10 +149,10 @@
   text-align: center;
   padding: 0 24px;
   z-index: 2;
+  gap: 22px;
 }
 
-/* Scrim/filtro sobre la media del hero (vídeo e imagen) para que el título
-   y los botones se lean bien. Va por encima de la media y por debajo del texto. */
+/* Scrim sutil para legibilidad del título/CTA sobre la media */
 .HeroCTA__media::after {
   content: "";
   position: absolute;
@@ -46,89 +161,104 @@
   pointer-events: none;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.20) 0%,
-    rgba(0, 0, 0, 0.32) 50%,
-    rgba(0, 0, 0, 0.55) 100%
+    rgba(0, 0, 0, 0.18) 0%,
+    rgba(0, 0, 0, 0.28) 55%,
+    rgba(0, 0, 0, 0.48) 100%
   );
 }
-
-/* El contenido (título + CTA) por encima del scrim */
 .HeroCTA__content {
   position: relative;
   z-index: 2;
 }
-
-/* Un poco más de aire bajo el título del hero */
-.HeroCTA__title {
-  margin-bottom: 4px;
+.HeroCTA__banner_logo {
+  margin-top: 4px;
 }
 
 /* --------------------------------------------------------------------------
-   2) CTA del hero ("Book Now") — con fondo para que destaque sobre el vídeo
+   4) BOTONES — pills refinados y más pequeños, consistentes en toda la web
    -------------------------------------------------------------------------- */
+.button {
+  border-radius: 999px !important;
+  letter-spacing: 0.1em !important;
+  font-size: 13px !important;
+  padding: 9px 22px !important;
+  min-height: 0 !important;
+  transition: all 0.25s cubic-bezier(0.19, 1, 0.22, 1) !important;
+}
+
+/* CTA del hero con fondo de marca para destacar sobre el vídeo/imagen */
 .HeroCTA .button {
-  background-color: #ffa400;
-  border-color: #ffa400;
-  color: #fff;
-  border-radius: 24px;
-  padding: 11px 28px;
-  letter-spacing: 0.08em;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  background-color: var(--rd-accent) !important;
+  border-color: var(--rd-accent) !important;
+  color: #fff !important;
+  padding: 11px 28px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.20) !important;
 }
 .HeroCTA .button:hover:not([disabled]),
 .HeroCTA .button:focus:not([disabled]) {
-  background-color: #fff;
-  border-color: #fff;
-  color: #2a2a2a;
+  background-color: #fff !important;
+  border-color: #fff !important;
+  color: var(--rd-ink) !important;
+  transform: translateY(-1px);
 }
 
 /* --------------------------------------------------------------------------
-   3) TEXTOS MÁS LIMPIOS Y QUE RESPIRAN
-   Más interlineado y separación entre párrafos en los bloques de texto largo.
+   5) TARJETAS — más redondeadas, sombra suave, hover sutil; más limpias
    -------------------------------------------------------------------------- */
-.PageWithSideMenu__content,
-.RestaurantBookingCalendar__body,
-.TextAndLink__text,
-.body_copy {
-  line-height: 1.75;
-}
-.PageWithSideMenu__content p,
-.RestaurantBookingCalendar__body p,
-.TextAndLink__text p,
-.body_copy p {
-  margin-bottom: 1.15em;
-}
-.PageWithSideMenu__content h2,
-.PageWithSideMenu__content h3 {
-  margin-top: 1.6em;
-  margin-bottom: 0.5em;
+.SimpleCard__link,
+.SimpleCard__image,
+.SimpleCard__image .intrinsic-image,
+.SimpleCard__image img,
+.Card,
+.Card__image,
+.JournalCard__image,
+.DetailCard,
+.EventsRow__cell .Card {
+  border-radius: var(--rd-radius) !important;
 }
 
-/* --------------------------------------------------------------------------
-   4) SECCIONES, CARDS Y CARRUSELES QUE RESPIRAN
-   Más aire vertical alrededor de los bloques principales (sin tocar el cálculo
-   interno de los carruseles flickity, solo su separación exterior).
-   -------------------------------------------------------------------------- */
-.CardsRow,
-.EventsRow,
-.CTAs,
-.DetailCardGrid,
-.JournalCardGrid,
-.InstagramFeed,
-.PositionsListings,
-.TextAndLink {
-  margin-top: clamp(36px, 5vw, 84px);
-  margin-bottom: clamp(36px, 5vw, 84px);
+.SimpleCard,
+.JournalCard,
+.DetailCard {
+  transition: transform 0.3s cubic-bezier(0.19, 1, 0.22, 1),
+    box-shadow 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.SimpleCard:hover,
+.JournalCard:hover,
+.DetailCard:hover {
+  transform: translateY(-4px);
 }
 
-/* Cabeceras de fila con algo más de separación respecto a las tarjetas */
-.CardsRow__header,
-.EventsRow__header {
-  margin-bottom: clamp(18px, 2.4vw, 36px);
+/* Sombra suave en imágenes de tarjeta para separarlas del fondo */
+.SimpleCard__image,
+.Card__image,
+.JournalCard__image {
+  box-shadow: var(--rd-shadow);
+}
+.SimpleCard:hover .SimpleCard__image,
+.JournalCard:hover .JournalCard__image {
+  box-shadow: var(--rd-shadow-hover);
 }
 
-/* Un punto más de aire entre tarjetas en las rejillas (no carrusel) */
+/* Más aire entre tarjetas en rejillas (no carrusel) */
 .DetailCardGrid,
 .JournalCardGrid__cards {
-  gap: clamp(20px, 2.4vw, 40px);
+  gap: clamp(22px, 2.6vw, 44px) !important;
+}
+
+/* --------------------------------------------------------------------------
+   6) CABECERA / NAV — más compacta y limpia
+   -------------------------------------------------------------------------- */
+.Header__inner {
+  padding-top: clamp(14px, 1.6vw, 22px);
+  padding-bottom: clamp(14px, 1.6vw, 22px);
+}
+
+/* --------------------------------------------------------------------------
+   7) DETALLES — marquee más discreto
+   -------------------------------------------------------------------------- */
+.Marquee--bar .Marquee__text,
+.Marquee--bar p {
+  font-size: 12px !important;
+  letter-spacing: 0.14em !important;
 }
