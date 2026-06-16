@@ -1,7 +1,7 @@
 ---
 // Pie de página — réplica del Footer del tema original (con Newsletter en modo demo).
 import LanguageSwitcher from './LanguageSwitcher.astro';
-import { useTranslations, localePath, defaultLocale } from '../../i18n/ui';
+import { useTranslations, localePath, switchLocalePath, defaultLocale, type Locale } from '../../i18n/ui';
 
 const locale = Astro.currentLocale ?? defaultLocale;
 const t = useTranslations(locale);
@@ -28,8 +28,7 @@ const supportingInfo = [
   { href: '#', label: t('myAccount') },
   { href: l('/faqs/'), label: t('faqs') },
   { href: l('/press/'), label: t('press') },
-  { href: l('/terms-conditions/'), label: t('terms') },
-  { href: '/es/terminos-y-condiciones/', label: 'Términos y Condiciones' },
+  { href: switchLocalePath('/terms-conditions/', locale as Locale), label: t('terms') },
   { href: l('/privacy-policy/'), label: t('privacy') },
   { href: '#', label: t('internalInfo') },
 ];

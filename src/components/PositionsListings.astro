@@ -32,7 +32,9 @@ interface Props {
 }
 
 import { useContent } from '../i18n/content';
+import { useTranslations } from '../i18n/ui';
 const tc = useContent(Astro.currentLocale);
+const t = useTranslations(Astro.currentLocale);
 
 const { title, categories } = Astro.props;
 ---
@@ -46,11 +48,11 @@ const { title, categories } = Astro.props;
 				<nav class="PositionsListings__carousel-nav is-start js-nav">
 					<ul class="PositionsListings__carousel-nav-list">
 						<li class="PositionsListings__carousel-nav-item">
-							<button class="PositionsListings__carousel-nav-button js-prev">Prev</button>
+							<button class="PositionsListings__carousel-nav-button js-prev">{t('prev')}</button>
 						</li>
 						<span class="PositionsListings__carousel-nav-separator">&nbsp;/&nbsp;</span>
 						<li class="PositionsListings__carousel-nav-item">
-							<button class="PositionsListings__carousel-nav-button js-next">Next</button>
+							<button class="PositionsListings__carousel-nav-button js-next">{t('next')}</button>
 						</li>
 					</ul>
 				</nav>

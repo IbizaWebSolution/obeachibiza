@@ -45,7 +45,9 @@ interface Props {
 }
 
 import { useContent } from '../i18n/content';
+import { useTranslations } from '../i18n/ui';
 const tc = useContent(Astro.currentLocale);
+const t = useTranslations(Astro.currentLocale);
 
 const { title, identifier, cards } = Astro.props;
 
@@ -81,11 +83,11 @@ const carouselOptions = {
 				<nav class="CardsRow__carousel-nav is-start" g-ref="nav">
 			<ul class="CardsRow__carousel-nav-list">
 				<li class="CardsRow__carousel-nav-item">
-					<button class="CardsRow__carousel-nav-button" g-ref="prev">Prev</button>
+					<button class="CardsRow__carousel-nav-button" g-ref="prev">{t('prev')}</button>
 				</li>
 				<span class="CardsRow__carousel-nav-separator">&nbsp;/&nbsp;</span>
 				<li class="CardsRow__carousel-nav-item">
-					<button class="CardsRow__carousel-nav-button" g-ref="next">Next</button>
+					<button class="CardsRow__carousel-nav-button" g-ref="next">{t('next')}</button>
 				</li>
 			</ul>
 		</nav>

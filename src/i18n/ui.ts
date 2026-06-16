@@ -62,6 +62,9 @@ const en = {
   discoverBlog: 'Discover our blog',
   jumpIn: 'Jump In',
   copyright: '© O Beach Ibiza 2026 All rights reserved | WE ARE IN NO WAY CONNECTED TO OCEAN CLUB MARBELLA.',
+  comingSoon: 'Coming soon',
+  prev: 'Prev',
+  next: 'Next',
 };
 
 type UiKeys = typeof en;
@@ -111,6 +114,9 @@ const es: UiKeys = {
   discoverBlog: 'Descubre nuestro blog',
   jumpIn: 'Entra',
   copyright: '© O Beach Ibiza 2026 Todos los derechos reservados | NO TENEMOS NINGUNA RELACIÓN CON OCEAN CLUB MARBELLA.',
+  comingSoon: 'Próximamente',
+  prev: 'Anterior',
+  next: 'Siguiente',
 };
 
 const it: UiKeys = {
@@ -158,6 +164,9 @@ const it: UiKeys = {
   discoverBlog: 'Scopri il nostro blog',
   jumpIn: 'Entra',
   copyright: '© O Beach Ibiza 2026 Tutti i diritti riservati | NON SIAMO IN ALCUN MODO COLLEGATI A OCEAN CLUB MARBELLA.',
+  comingSoon: 'Prossimamente',
+  prev: 'Precedente',
+  next: 'Successivo',
 };
 
 const fr: UiKeys = {
@@ -205,6 +214,9 @@ const fr: UiKeys = {
   discoverBlog: 'Découvrez notre blog',
   jumpIn: 'Plongez',
   copyright: '© O Beach Ibiza 2026 Tous droits réservés | NOUS NE SOMMES EN AUCUN CAS LIÉS À OCEAN CLUB MARBELLA.',
+  comingSoon: 'Bientôt disponible',
+  prev: 'Précédent',
+  next: 'Suivant',
 };
 
 const de: UiKeys = {
@@ -252,6 +264,9 @@ const de: UiKeys = {
   discoverBlog: 'Entdecke unseren Blog',
   jumpIn: 'Spring rein',
   copyright: '© O Beach Ibiza 2026 Alle Rechte vorbehalten | WIR STEHEN IN KEINERLEI VERBINDUNG ZUM OCEAN CLUB MARBELLA.',
+  comingSoon: 'Demnächst',
+  prev: 'Zurück',
+  next: 'Weiter',
 };
 
 const ui: Record<Locale, UiKeys> = { en, es, it, fr, de };
