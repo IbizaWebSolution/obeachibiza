@@ -1,0 +1,184 @@
+[
+  {
+    "category": "Visiter O Beach",
+    "items": [
+      {
+        "q": "Quels sont les horaires d'ouverture ?",
+        "a": "<p>Nos horaires d'ouverture habituels vont de 13:00h jusqu'à une heure comprise entre 22:00h et 23:00h, selon l'événement et la période de la saison.</p><ul><li><strong>Basse saison</strong> : 13:00h – environ 22:00h</li><li><strong>Haute saison &amp; événements spéciaux</strong> : 13:00h – environ 23:00h</li><li><strong>Restaurant</strong> : 13:00h – 21:00h</li></ul><p>Veuillez noter que <strong>les horaires d'ouverture peuvent varier</strong> en fonction de l'événement, des conditions météorologiques ou à la discrétion de la direction.</p>"
+      },
+      {
+        "q": "Ai-je besoin de billets d'entrée si j'ai réservé un espace ?",
+        "a": "<p>L'entrée est déjà incluse dans le prix de tous les lits, tables, cabanas et canapés de l'établissement.</p>"
+      },
+      {
+        "q": "Les enfants sont-ils admis dans le day club ?",
+        "a": "<p>O Beach Ibiza est un établissement réservé aux adultes. Les clients doivent être âgés de 18 ans ou plus pour entrer.</p>"
+      },
+      {
+        "q": "Y a-t-il un code vestimentaire ?",
+        "a": "<p>O Beach Ibiza se réserve le droit de refuser l'admission en cas de tenue inappropriée. Les articles et vêtements interdits incluent, sans s'y limiter :</p><ul><li>Peinture corporelle, déguisements ou costumes fantaisie</li><li>Accessoires d'enterrement de vie de garçon ou de jeune fille tels que voiles, couronnes, écharpes ou t-shirts/vêtements assortis</li><li>Chaussures fantaisie ou à thème</li><li>Accessoires de toute sorte, y compris les structures gonflables</li></ul><p>Les clients sont tenus de s'habiller de manière appropriée pour un environnement de piscine en journée. Un maillot de bain doit être porté pour entrer dans la piscine, et le port de chaussures est obligatoire à tout moment lors des déplacements dans l'établissement.</p><p>Tous les clients doivent porter des chaussures appropriées à leur arrivée et sont tenus de quitter l'établissement vêtus de manière respectueuse. Les maillots d'équipes sportives sont strictement interdits. Les vêtements affichant un langage, des images ou des symboles offensants ne seront pas autorisés.</p><p>Pour plus d'informations, veuillez consulter nos Conditions générales complètes.</p>"
+      },
+      {
+        "q": "Est-il possible de sortir et de revenir dans le day club ?",
+        "a": "<p>Il n'est PAS permis de sortir et de revenir. Le prix d'entrée complet vous sera facturé si vous sortez et souhaitez revenir.</p>"
+      },
+      {
+        "q": "Allons-nous être mouillés ?",
+        "a": "<p>Nous tenons à informer nos clients que des jets d'eau circulaires sont intégrés au bord de la piscine et s'activent périodiquement. Pour garder vos affaires en sécurité et au sec, nous vous recommandons de ranger vos objets de valeur dans les casiers mis à disposition. Cela est également précisé dans les conditions générales de l'établissement.</p>"
+      },
+      {
+        "q": "Vais-je être photographié ?",
+        "a": "<p>En entrant dans l'établissement, vous acceptez nos conditions générales, qui incluent le consentement à être photographié ou filmé pendant votre présence sur les lieux. Nous disposons de photographes et de vidéastes internes présents lors de certains événements (mais pas tous).</p><p>Les photos des événements sont généralement publiées sous une semaine sur notre page Facebook officielle : <a href=\"https://www.facebook.com/obeachibiza\" target=\"_blank\" rel=\"noreferrer noopener\">www.facebook.com/obeachibiza</a>.</p>"
+      },
+      {
+        "q": "Puis-je apporter mon appareil photo dans le day club ?",
+        "a": "<p>Vous pouvez apporter un petit appareil photo personnel dans l'établissement ; toutefois, les appareils à grand objectif ou reflex (SLR) ne sont pas autorisés. Les caméras vidéo non autorisées sont également interdites à tout moment. Si vous souhaitez filmer à l'intérieur du Day Club ou utiliser du matériel professionnel, veuillez contacter notre équipe Marketing au moins une semaine à l'avance pour obtenir une autorisation.</p>"
+      }
+    ]
+  },
+  {
+    "category": "Réservations & lits",
+    "items": [
+      {
+        "q": "Puis-je ajouter des invités à ma réservation ?",
+        "a": "<p>Chaque réservation de lit ou de table est valable pour un nombre déterminé de personnes. Il n'est pas possible d'ajouter des invités supplémentaires, veuillez donc vous assurer que votre réservation couvre le nombre total de personnes présentes.</p>"
+      },
+      {
+        "q": "Les parasols sont-ils garantis avec tous les lits ?",
+        "a": "<p>Les parasols ne sont pas garantis dans la zone du Sunset Lounge. Tous les autres lits et tables disposent de parasols, sous réserve des conditions météorologiques.</p>"
+      },
+      {
+        "q": "Le numéro de lit que nous avons choisi est-il garanti comme étant celui que nous aurons le jour même ?",
+        "a": "<p>Nous ferons toujours de notre mieux pour respecter le lit ou la table que vous avez choisi. Cependant, occasionnellement, pour des raisons opérationnelles, de sécurité ou liées à un événement, nous pourrions être amenés à déplacer votre réservation vers un autre espace approprié au sein de l'établissement.</p><p>Si cela se produit, nous veillerons à ce que votre nouvel emplacement soit aussi comparable que possible, mais veuillez noter que cela ne donne droit à aucun remboursement ni compensation.</p>"
+      },
+      {
+        "q": "Y a-t-il des espaces de places assises libres disponibles dans l'établissement ?",
+        "a": "<p>L'établissement dispose d'un nombre limité d'espaces de places assises non réservées, disponibles selon le principe du premier arrivé, premier servi, mais ceux-ci ne peuvent être garantis. Pour vous assurer un espace dédié pour la journée, nous vous recommandons de réserver un lit ou une table à l'avance afin d'éviter toute déception.</p>"
+      },
+      {
+        "q": "Puis-je choisir quel espace du Sunset Lounge nous aurons ?",
+        "a": "<p>Malheureusement, il n'est pas possible de sélectionner un espace Lounge spécifique à l'avance. Tous les espaces Lounge sont attribués à l'arrivée par notre équipe d'hôtes et hôtesses.</p>"
+      },
+      {
+        "q": "Où puis-je prendre un bain de soleil ?",
+        "a": "<p>Si vous souhaitez prendre un bain de soleil, nous vous recommandons de réserver à l'avance un lit adapté à cet usage, car les clients ne sont pas autorisés à s'allonger sur la pelouse ou autour de la piscine.</p>"
+      },
+      {
+        "q": "Combien de temps à l'avance devons-nous réserver les lits ?",
+        "a": "<p>Nous lançons nos réservations de lits en <strong>novembre</strong> chaque année. Nous recommandons toujours de réserver le plus tôt possible afin d'éviter toute déception, car les espaces et dates les plus prisés se vendent souvent à l'approche de l'échéance.</p>"
+      },
+      {
+        "q": "Puis-je acheter des bracelets VIP ?",
+        "a": "<p>Non. Seuls les clients ayant réservé un lit VIP recevront des bracelets VIP.</p>"
+      },
+      {
+        "q": "Nous avons réservé un lit pour Ibiza Spray. Pouvons-nous remplacer le forfait Champagne par des spiritueux ?",
+        "a": "<p>Malheureusement, les forfaits Champagne pour les événements Ibiza Spray ne peuvent être modifiés ni personnalisés. Cependant, vous pouvez tout à fait acheter des boissons supplémentaires sur notre menu habituel le jour même pour compléter votre forfait.</p>"
+      }
+    ]
+  },
+  {
+    "category": "Paiements & tarifs",
+    "items": [
+      {
+        "q": "Quand dois-je régler le solde restant de ma réservation ?",
+        "a": "<p>Votre serveur traitera le solde restant dès votre arrivée à votre lit ou à votre table. Le paiement peut être effectué par carte ou en espèces le jour même.</p>"
+      },
+      {
+        "q": "Dois-je utiliser la même carte que celle utilisée pour payer l'acompte afin de régler le montant restant ?",
+        "a": "<p>Ce n'est pas nécessaire. Vous pourrez payer avec une autre carte ou en espèces le jour même.</p>"
+      },
+      {
+        "q": "Pouvez-vous m'expliquer ce que signifient le droit d'entrée (cover charge) et la consommation minimum ?",
+        "a": "<p>Les lits sont composés d'une consommation minimum à laquelle s'ajoute un droit d'entrée (cover charge). La consommation minimum correspond au montant minimum que vous devez dépenser ce jour-là pour réserver le lit. Ce montant peut être dépensé en nourriture &amp; boissons de votre choix.</p><p>Le droit d'entrée correspond à ce que vous payez pour louer le lit pour la journée.</p><p>L'acompte versé pour réserver le lit est déduit du coût total de la réservation. Par exemple, si le lit comporte un droit d'entrée de 100€ et une consommation minimum de 600€, le coût total du lit est de 700€ et vous récupérez 600€ à dépenser en nourriture et boissons de votre choix.</p><p>*Veuillez noter que les événements <strong>Ibiza Spray</strong> fonctionnent selon une tarification et des forfaits spéciaux qui diffèrent des événements standard.</p><p>Les événements <strong>Ibiza Spray</strong> de mai &amp; septembre comprennent un droit d'entrée, une consommation minimum et un forfait cava, qui fournit un nombre déterminé de bouteilles de cava en fonction du nombre de personnes par table ou par lit.</p><p>Les événements <strong>Ibiza Spray</strong> de juin, juillet &amp; août comprennent un forfait Champagne, combinant cava, champagne et une consommation minimum. Ces forfaits sont fixes et ne peuvent être modifiés ni échangés.</p><p>Pour tous les détails de ce qui est inclus et les tarifs de chaque espace, veuillez consulter le calendrier des événements sur notre site web.</p>"
+      },
+      {
+        "q": "Pouvez-vous me dire à combien s'élève le prix dans une devise autre que l'euro ?",
+        "a": "<p>Malheureusement, nous ne sommes pas en mesure de confirmer le montant exact en GBP, car tous les frais sont facturés dans notre devise locale, l'euro (€). Le taux de conversion final sera déterminé par votre banque ou votre fournisseur de carte au moment du paiement.</p><p>À titre indicatif uniquement, vous pouvez consulter les derniers taux de change sur <a href=\"https://www.xe.com\" target=\"_blank\" rel=\"noreferrer noopener\">www.xe.com</a>.</p>"
+      },
+      {
+        "q": "Qu'est-ce que les frais de service ?",
+        "a": "<p>À O Beach Ibiza, des frais de service facultatifs de 10% sont ajoutés à toutes les additions finales à titre de pourboire.</p>"
+      },
+      {
+        "q": "Acceptez-vous les cryptomonnaies ?",
+        "a": "<p>O Beach Ibiza est reconnu comme un établissement acceptant le paiement en cryptomonnaie.</p><p>Veuillez noter que nous ne recevons pas directement de cryptomonnaie et n'assumons aucun risque lié aux fluctuations de la valeur de la devise.</p><p>Les paiements sont traités par <strong>Bitnovo</strong>, qui convertit la cryptomonnaie en euros et dépose la valeur équivalente directement sur notre compte bancaire.</p>"
+      },
+      {
+        "q": "Disposez-vous d'un distributeur automatique de billets ?",
+        "a": "<p>Oui, nous disposons d'un distributeur automatique de billets dans l'établissement.</p>"
+      },
+      {
+        "q": "S'il pleut, serai-je remboursé ?",
+        "a": "<p>O Beach Ibiza applique une <strong>politique stricte de non-remboursement</strong>. En cas de conditions météorologiques défavorables ou dangereuses, l'établissement peut ajuster ses horaires d'ouverture, sa programmation d'événements, ou fermer plus tôt pour des raisons de sécurité.</p><p>Si le day club doit fermer entièrement en raison de conditions météorologiques extrêmes, vous pouvez demander à reporter votre réservation à une autre date disponible au cours de la même saison (sous réserve de disponibilité). Cette modification doit être demandée avant 12:00 (midi) le jour de votre réservation initiale en contactant notre équipe au +34 971 80 32 60.</p><p>Lorsque l'établissement reste ouvert et opérationnel, aucun remboursement ni compensation ne sera accordé en aucune circonstance.</p><p>Pour plus d'informations, veuillez consulter nos Conditions générales complètes.</p>"
+      }
+    ]
+  },
+  {
+    "category": "Installations & services",
+    "items": [
+      {
+        "q": "Fournissez-vous un accès Wi-Fi gratuit dans l'établissement ?",
+        "a": "<p>Oui, un accès Wi-Fi gratuit est fourni dans l'établissement, alors n'hésitez pas à publier sur vos réseaux sociaux !</p>"
+      },
+      {
+        "q": "Puis-je apporter des bagages dans le day club ?",
+        "a": "<p>Nous ne stockons aucun bagage, grand sac ou casque de moto dans l'établissement ni dans aucun de nos établissements, ils ne seront donc pas autorisés à l'intérieur.</p><p>Pour toute assistance bagages, vous pouvez contacter Ibiza Luggage, qui propose un service pratique de collecte et de livraison sur toute l'île.</p><div class=\"Faqs__callout\"><img decoding=\"async\" src=\"/media/2025/06/Logo_-1-e1750755509572-800x669.webp\" alt=\"Ibiza Luggage\" width=\"57\" height=\"68\"><div><p><strong>IBIZA LUGGAGE</strong></p><p><em>Vivez votre journée sans stress — nous récupérons vos bagages, les gardons en sécurité et les livrons exactement quand et où vous le souhaitez, afin que vous puissiez profiter d'O Beach et de tout ce que l'île a à offrir.</em></p><p><a class=\"button\" href=\"https://wa.link/hcka7t\" target=\"_blank\" rel=\"noreferrer noopener\">Réservez</a></p></div></div>"
+      },
+      {
+        "q": "Des serviettes me seront-elles fournies ?",
+        "a": "<p>Un nombre limité de serviettes est fourni aux clients ayant réservé un lit, une table ou une cabana. Les clients disposant de billets d'entrée ne reçoivent pas de serviettes, mais il peut y en avoir un nombre limité disponible le jour même. Les serviettes personnelles ne sont pas autorisées à l'intérieur de l'établissement.</p><p>Des serviettes peuvent être achetées à la O Beach Boutique – veuillez conserver votre reçu d'achat si vous souhaitez ramener votre serviette chez vous.</p>"
+      },
+      {
+        "q": "Y a-t-il des casiers que je peux utiliser ?",
+        "a": "<p>Oui – des casiers sont disponibles à l'intérieur du day club pour les clients, au tarif de €10 par jour. Chaque casier comprend un chargeur de téléphone gratuit, et vous pouvez l'ouvrir et le fermer autant de fois que vous le souhaitez tout au long de la journée.</p><p>Veuillez demander à un hôte le jour même de vous indiquer l'emplacement des casiers.</p>"
+      },
+      {
+        "q": "Pouvons-nous apporter de la nourriture et des boissons dans le day club ?",
+        "a": "<p>Non – la nourriture et les boissons (y compris l'eau) achetées ailleurs ne peuvent pas être introduites dans le day club. Cela s'applique également aux articles provenant du THB Ocean Beach Hotel / BONITO.</p><p>Si vous avez des exigences alimentaires particulières ou des allergies, veuillez contacter le day club avant votre visite afin que nous puissions examiner et satisfaire votre demande dans la mesure du possible.</p>"
+      },
+      {
+        "q": "Y a-t-il des installations pour les clients à mobilité réduite ou un accès en fauteuil roulant ?",
+        "a": "<p>Oui, O Beach Ibiza est accessible aux clients à mobilité réduite. L'établissement dispose de points d'accès de plain-pied, de toilettes accessibles, et d'un personnel disponible pour vous aider en cas de besoin. Si vous avez besoin d'une assistance particulière à votre arrivée, veuillez vous adresser à notre équipe de Sécurité ou d'Accueil, qui se fera un plaisir de vous aider.</p>"
+      },
+      {
+        "q": "Je dois apporter mes médicaments (par exemple de l'insuline). Comment cela sera-t-il géré dans l'établissement ?",
+        "a": "<p>Les clients qui ont besoin de médicaments (y compris l'insuline ou les traitements sensibles à la température) sont invités à en informer le personnel à leur arrivée ou avant leur visite. La Sécurité fournira des indications claires sur les options disponibles pour les médicaments, qui peuvent soit :</p><ul><li>Être conservés sur le client, entièrement à ses propres risques et sous sa responsabilité, <strong>ou</strong></li><li>Être stockés en toute sécurité auprès de notre équipe médicale sur place à l'infirmerie, où une réfrigération est disponible si nécessaire.</li></ul><p>Les clients peuvent accéder à l'infirmerie à tout moment s'ils souhaitent stocker ou s'auto-administrer leurs médicaments en privé.</p>"
+      },
+      {
+        "q": "Pouvons-nous contacter directement la Boutique ?",
+        "a": "<p>Oui, vous pouvez envoyer un e-mail à la Boutique à l'adresse <a href=\"mailto:boutique@obeachibiza.com\">boutique@obeachibiza.com</a>.</p>"
+      }
+    ]
+  },
+  {
+    "category": "Restaurant & événements",
+    "items": [
+      {
+        "q": "Ai-je besoin d'un billet ou dois-je payer une entrée pour accéder au restaurant ?",
+        "a": "<p>Toutes les réservations au restaurant sont soumises à un coût de €75 par personne.</p><p>Pour confirmer votre réservation, un prépaiement non remboursable de €50 par personne est requis au moment de la réservation.</p><p>Ce prépaiement se répartit comme suit :</p><ul><li>€25 couvrent vos frais d'entrée.</li><li>€25 sont crédités sur votre consommation minimum au restaurant.</li></ul><p>Les €25 restants par personne pour atteindre la consommation minimum de €50 sont payables le jour même au restaurant.</p>"
+      },
+      {
+        "q": "Avez-vous des événements tous les jours ?",
+        "a": "<p>Oui, nous avons des événements et des DJ tous les jours tout au long de l'été, avec des animations spéciales à certaines dates. Vous pouvez consulter notre calendrier complet des événements sur <a href=\"/events-calendar/\">obeachibiza.com/events-calendar</a>.</p>"
+      },
+      {
+        "q": "Nous avons une réservation chez vous et nous fêterons un anniversaire ou une occasion spéciale. Pouvez-vous faire quelque chose de spécial pour nous ?",
+        "a": "<p>Oui, nous proposons une gamme de forfaits de célébration qui peuvent désormais être réservés directement en ligne dans la rubrique « Celebration Packages ».</p><p>Pour toute question, veuillez contacter notre équipe commerciale à l'adresse <a href=\"mailto:sales@obeachibiza.com\">sales@obeachibiza.com</a>.</p>"
+      }
+    ]
+  },
+  {
+    "category": "Hôtels, emploi & plus",
+    "items": [
+      {
+        "q": "J'ai réservé auprès du THB Ocean Beach Hotel / Bonito Ibiza Hotel. Ai-je droit à des avantages ?",
+        "a": "<p><strong>CLIENTS DU THB OCEAN BEACH HOTEL</strong></p><p>Les clients séjournant au THB Ocean Beach Hotel ayant réservé leur séjour via <a href=\"/\">obeachibiza.com</a> ou <a href=\"https://thbhotels.com\" target=\"_blank\" rel=\"noreferrer noopener\">thbhotels.com</a> bénéficieront d'une entrée gratuite à O Beach Ibiza du lundi au dimanche en présentant leur bracelet d'hôtel à l'entrée de l'établissement.</p><p>Les clients réservant directement via le site web d'O Beach ou le site web de THB et séjournant à Naeco ou Los Molinos bénéficieront d'une entrée à tarif réduit de 50% du lundi au dimanche, ainsi que d'un ticket boisson gratuit par personne et par visite. Cette offre s'applique uniquement en cas de paiement à l'entrée le jour de l'événement et sur présentation de leur bracelet d'hôtel. Il en va de même pour tout client réservant dans l'un des hôtels THB via un tiers.</p><p><strong>BONITO IBIZA HOTEL</strong></p><p>Les clients séjournant au Bonito Ibiza Hotel ont droit à des avantages exclusifs d'entrée à O Beach Ibiza, selon la manière dont leur séjour a été réservé.</p><p><strong>Lundis | Mercredis | Jeudis</strong></p><ul><li>Les clients réservant directement via le site web d'O Beach Ibiza bénéficient d'une entrée gratuite avant 16:00, qui inclut un bracelet VIP. Après 16:00 : une entrée à tarif réduit de 50% s'applique pour le reste de la journée, incluant une boisson et un bracelet VIP.</li><li>Les clients réservant via une société tierce bénéficient d'une entrée gratuite avant 14:00, incluant un bracelet VIP. Après 14:00 : une entrée à tarif réduit de 50% s'applique toute la journée, incluant une boisson et un bracelet VIP.</li></ul><p><strong>Mardis | Vendredis | Samedis | Dimanches</strong></p><ul><li>Les clients réservant directement via le site web d'O Beach Ibiza bénéficient d'une entrée gratuite avant 16:00, incluant un bracelet VIP. Après 16:00 : une entrée à tarif réduit de 50% s'applique toute la journée, incluant une boisson et un bracelet VIP.</li><li>Les clients réservant via une société tierce ont droit à une entrée à tarif réduit de 50% toute la journée, incluant une boisson et un bracelet VIP.</li></ul><p>Les clients doivent présenter une preuve de séjour valide à l'hôtel à leur arrivée. L'entrée est soumise à la capacité de l'établissement, aux conditions de l'événement et à la discrétion de la direction. Nous vous conseillons d'arriver tôt pour éviter les files d'attente ou toute déception, en particulier en haute saison ou lors d'événements spéciaux.</p>"
+      },
+      {
+        "q": "Où puis-je envoyer mon CV ?",
+        "a": "<p>Vous pouvez le télécharger directement sur notre page Recrutement.</p>"
+      }
+    ]
+  }
+]

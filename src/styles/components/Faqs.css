@@ -1,0 +1,285 @@
+/* ------------------------------------------------------------------ */
+/* FAQs — acordeón limpio (rediseño). Estética O Beach: titulares GT     */
+/* Proelium, acento #ffa400, tarjetas redondeadas sobre fondo claro.     */
+/* El colapso lo gestiona main.js vía .inside-faq.demo-collapsed.         */
+/* ------------------------------------------------------------------ */
+
+.Faqs {
+  background: #fafafa;
+  padding: clamp(48px, 8vw, 96px) 20px;
+}
+
+.Faqs__inner {
+  margin: 0 auto;
+  max-width: 880px;
+}
+
+/* --- Cabecera --- */
+.Faqs__head {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.Faqs__title {
+  color: #2a2a2a;
+  font-family: 'GT Proelium', tw_cen_mtregular, sans-serif;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.05;
+  margin: 0 0 14px;
+  text-transform: uppercase;
+}
+
+.Faqs__subtitle {
+  color: #6b6b6b;
+  font-family: tw_cen_mtregular, sans-serif;
+  font-size: clamp(16px, 2vw, 19px);
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 540px;
+}
+
+/* --- Navegación por categorías (anclas, sin JS) --- */
+.Faqs__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.Faqs__chip {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 999px;
+  color: #454545;
+  font-family: tw_cen_mtregular, sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  padding: 9px 18px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.Faqs__chip:hover {
+  background: #ffa400;
+  border-color: #ffa400;
+  color: #fff;
+}
+
+/* --- Grupo / categoría --- */
+.Faqs__group {
+  margin-bottom: 44px;
+  scroll-margin-top: 110px;
+}
+
+.Faqs__category {
+  align-items: center;
+  color: #2a2a2a;
+  display: flex;
+  font-family: 'GT Proelium', tw_cen_mtregular, sans-serif;
+  font-size: clamp(20px, 2.6vw, 26px);
+  gap: 14px;
+  margin: 0 0 18px;
+  text-transform: uppercase;
+}
+
+.Faqs__category::after {
+  background: linear-gradient(90deg, #ffa400, transparent);
+  border-radius: 2px;
+  content: '';
+  flex: 1;
+  height: 2px;
+}
+
+/* --- Lista de items --- */
+.Faqs__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Faqs__item {
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.Faqs__item:hover {
+  border-color: #ffd28a;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.05);
+}
+
+.Faqs__item:not(.demo-collapsed) {
+  border-color: #ffa400;
+  box-shadow: 0 8px 26px rgba(255, 164, 0, 0.1);
+}
+
+/* --- Pregunta (cabecera clicable) --- */
+.Faqs__question {
+  align-items: center;
+  color: #2a2a2a;
+  cursor: pointer;
+  display: flex;
+  font-family: 'GT Proelium', tw_cen_mtregular, sans-serif;
+  font-size: clamp(16px, 1.9vw, 19px);
+  gap: 18px;
+  justify-content: space-between;
+  line-height: 1.3;
+  margin: 0;
+  padding: 22px 24px;
+  text-transform: none;
+  transition: color 0.2s ease;
+  user-select: none;
+}
+
+.Faqs__question:hover {
+  color: #ffa400;
+}
+
+/* Indicador +/- dibujado en CSS (sin dependencias de iconos) */
+.Faqs__icon {
+  flex-shrink: 0;
+  height: 18px;
+  position: relative;
+  width: 18px;
+}
+
+.Faqs__icon::before,
+.Faqs__icon::after {
+  background: #ffa400;
+  border-radius: 2px;
+  content: '';
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transition: transform 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.Faqs__icon::before {
+  height: 2px;
+  margin: -1px 0 0 -9px;
+  width: 18px;
+}
+
+.Faqs__icon::after {
+  height: 18px;
+  margin: -9px 0 0 -1px;
+  width: 2px;
+}
+
+/* Abierto: la barra vertical desaparece → queda un "−" */
+.Faqs__item:not(.demo-collapsed) .Faqs__icon::after {
+  transform: rotate(90deg);
+  opacity: 0;
+}
+
+/* --- Respuesta --- */
+.Faqs__answer {
+  color: #555;
+  font-family: tw_cen_mtregular, sans-serif;
+  font-size: clamp(15px, 1.7vw, 17px);
+  line-height: 1.65;
+  padding: 0 24px 24px;
+}
+
+.Faqs__item:not(.demo-collapsed) .Faqs__answer {
+  animation: faq-reveal 0.3s ease;
+}
+
+@keyframes faq-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.Faqs__answer p {
+  margin: 0 0 12px;
+}
+
+.Faqs__answer p:last-child {
+  margin-bottom: 0;
+}
+
+.Faqs__answer ul {
+  margin: 0 0 12px;
+  padding-left: 22px;
+}
+
+.Faqs__answer li {
+  margin-bottom: 7px;
+}
+
+.Faqs__answer a {
+  color: #ffa400;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.Faqs__answer a.button {
+  text-decoration: none;
+}
+
+.Faqs__answer strong {
+  color: #2a2a2a;
+}
+
+/* Bloque destacado (p. ej. Ibiza Luggage) dentro de una respuesta */
+.Faqs__callout {
+  align-items: center;
+  background: #faf7f2;
+  border: 1px solid #f0e6d6;
+  border-radius: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 16px 0 4px;
+  padding: 18px 20px;
+}
+
+.Faqs__callout img {
+  flex-shrink: 0;
+  height: auto;
+  width: 57px;
+}
+
+.Faqs__callout > div {
+  flex: 1;
+  min-width: 220px;
+}
+
+.Faqs__callout p {
+  margin: 0 0 8px;
+}
+
+/* --- Cierre / ayuda --- */
+.Faqs__help {
+  border-top: 1px solid #e6e6e6;
+  margin-top: 16px;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.Faqs__help p {
+  color: #2a2a2a;
+  font-family: 'GT Proelium', tw_cen_mtregular, sans-serif;
+  font-size: clamp(20px, 3vw, 28px);
+  margin: 0 0 20px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  .Faqs__question {
+    padding: 18px 18px;
+  }
+  .Faqs__answer {
+    padding: 0 18px 20px;
+  }
+}
