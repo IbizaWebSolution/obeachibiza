@@ -5,8 +5,15 @@ import PageWithSideMenu from '../components/PageWithSideMenu.astro';
 import meta from '../data/pages-meta.json';
 import hero00 from '../data/sections/press/00-HeroCTA.json';
 import page01 from '../data/sections/press/01-PageWithSideMenu.json';
+import bodyEs from '../data/sections/press/01-PageWithSideMenu.es.json';
+import bodyIt from '../data/sections/press/01-PageWithSideMenu.it.json';
+import bodyFr from '../data/sections/press/01-PageWithSideMenu.fr.json';
+import bodyDe from '../data/sections/press/01-PageWithSideMenu.de.json';
 
 const m = meta['press'];
+const bodies: Record<string, string> = { es: bodyEs.html, it: bodyIt.html, fr: bodyFr.html, de: bodyDe.html };
+const locale = Astro.currentLocale ?? 'en';
+const props01 = { ...page01.props, html: bodies[locale] ?? page01.props.html };
 ---
 
 <Base title={m.title} description={m.description} bodyClass={m.bodyClass}>
@@ -14,7 +21,7 @@ const m = meta['press'];
   <article class="post" id="post-177368">
     <div class="grid">
       <div class="container">
-        <PageWithSideMenu {...page01.props} />
+        <PageWithSideMenu {...props01} />
       </div>
     </div>
   </article>
