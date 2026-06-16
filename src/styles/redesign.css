@@ -152,8 +152,10 @@ li {
   gap: 22px;
 }
 
-/* Scrim sutil para legibilidad del título/CTA sobre la media */
-.HeroCTA__media::after {
+/* Scrim sutil para legibilidad del título/CTA sobre la media.
+   NO se aplica a los heroes redondeados (el degradado rectangular se veía por
+   las esquinas/lados fuera de la elipse). Esos usan sombra de texto. */
+.HeroCTA:not(.HeroCTA--rounded) .HeroCTA__media::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -165,6 +167,11 @@ li {
     rgba(0, 0, 0, 0.28) 55%,
     rgba(0, 0, 0, 0.48) 100%
   );
+}
+/* Heroes redondeados (home "Pool Parties Perfected", "Book a Bed…"): sin scrim
+   rectangular; legibilidad con sombra de texto que respeta la forma redonda. */
+.HeroCTA--rounded .HeroCTA__title {
+  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.38), 0 1px 3px rgba(0, 0, 0, 0.25);
 }
 .HeroCTA__content {
   position: relative;
@@ -261,4 +268,102 @@ li {
 .Marquee--bar p {
   font-size: 12px !important;
   letter-spacing: 0.14em !important;
+}
+
+/* --------------------------------------------------------------------------
+   8) PÁGINAS DE PAQUETES/MENÚS (Drinks, Bed Menus, Celebration) — más limpias
+   -------------------------------------------------------------------------- */
+
+/* Texto introductorio de estas páginas: medida cómoda, centrado y con aire */
+.content-container .container > h4,
+.grid .container > h4 {
+  max-width: 780px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  text-align: center;
+  line-height: 1.65 !important;
+  color: var(--rd-muted);
+  font-size: clamp(16px, 1.5vw, 20px) !important;
+}
+
+/* Botones de descarga de menús/PDF: pill de marca, limpio y con icono */
+.repeater-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  margin-top: clamp(28px, 4vw, 56px);
+}
+.repeater-item {
+  margin: 0 !important;
+}
+.common-button {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 10px;
+  background: #fff !important;
+  border: 1px solid var(--rd-line) !important;
+  color: var(--rd-ink) !important;
+  border-radius: 999px !important;
+  padding: 12px 26px !important;
+  font-family: tw_cen_mtregular, sans-serif;
+  font-size: 13px !important;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  box-shadow: var(--rd-shadow);
+  transition: all 0.25s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.common-button:hover {
+  background: var(--rd-accent) !important;
+  border-color: var(--rd-accent) !important;
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: var(--rd-shadow-hover);
+}
+.common-button svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* --------------------------------------------------------------------------
+   9) "PRÓXIMAMENTE" — de placeholder "en obras" a panel limpio y atractivo
+   (sección de compra de paquetes de celebración, reservas, etc.)
+   -------------------------------------------------------------------------- */
+.ComingSoon {
+  background: linear-gradient(155deg, #fff8ee 0%, #fdecd2 100%) !important;
+  border: 1px solid #f4e3c7 !important;
+  border-radius: 24px !important;
+  box-shadow: var(--rd-shadow);
+  padding: clamp(44px, 6vw, 80px) 28px !important;
+}
+.ComingSoon__badge {
+  background: var(--rd-accent);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  padding: 8px 20px;
+  box-shadow: 0 6px 18px rgba(255, 164, 0, 0.28);
+}
+.ComingSoon__title {
+  color: var(--rd-ink);
+  font-size: clamp(26px, 3.2vw, 40px) !important;
+  letter-spacing: 0.01em;
+  margin-bottom: 16px;
+}
+.ComingSoon__text {
+  color: var(--rd-muted);
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.65;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* El .container es el grid real; cuando el ComingSoon es hijo directo (p. ej.
+   la compra de paquetes de celebración) se colocaba en una columna estrecha.
+   Que ocupe el ancho de contenido completo. */
+.container > .ComingSoon {
+  grid-column: content;
+  width: 100%;
 }

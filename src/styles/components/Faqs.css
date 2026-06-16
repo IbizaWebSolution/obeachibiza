@@ -4,20 +4,23 @@
 /* El colapso lo gestiona main.js vía .inside-faq.demo-collapsed.         */
 /* ------------------------------------------------------------------ */
 
+/* El acordeón vive dentro de la columna de contenido de PageWithSideMenu
+   (junto al menú lateral Support), así que no lleva fondo a sangre ni ancho
+   propio: ocupa la columna. */
 .Faqs {
-  background: #fafafa;
-  padding: clamp(48px, 8vw, 96px) 20px;
+  background: transparent;
+  padding: 0;
 }
 
 .Faqs__inner {
-  margin: 0 auto;
-  max-width: 880px;
+  margin: 0;
+  max-width: none;
 }
 
 /* --- Cabecera --- */
 .Faqs__head {
-  margin-bottom: 40px;
-  text-align: center;
+  margin-bottom: 36px;
+  text-align: left;
 }
 
 .Faqs__title {
@@ -34,7 +37,7 @@
   font-family: tw_cen_mtregular, sans-serif;
   font-size: clamp(16px, 2vw, 19px);
   line-height: 1.5;
-  margin: 0 auto;
+  margin: 0;
   max-width: 540px;
 }
 
@@ -43,7 +46,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  justify-content: center;
+  justify-content: flex-start;
   margin-bottom: 48px;
 }
 

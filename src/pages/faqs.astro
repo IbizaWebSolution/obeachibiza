@@ -4,11 +4,44 @@ import HeroCTA from '../components/HeroCTA.astro';
 import FaqsContent from '../components/pages/FaqsContent.astro';
 import meta from '../data/pages-meta.json';
 import hero00 from '../data/sections/faqs/00-HeroCTA.json';
+import { useTranslations, localePath, switchLocalePath, defaultLocale, type Locale } from '../i18n/ui';
 
 const m = meta['faqs'];
+const locale = Astro.currentLocale ?? defaultLocale;
+const t = useTranslations(locale);
+
+// Menú lateral "Support" compartido con Press / Terms / Privacy (FAQs activo).
+const menuItems = [
+  { href: localePath(locale, '/faqs/'), label: t('faqs'), current: true },
+  { href: localePath(locale, '/press/'), label: t('press') },
+  { href: switchLocalePath('/terms-conditions/', locale as Locale), label: t('terms') },
+  { href: localePath(locale, '/privacy-policy/'), label: t('privacy') },
+];
 ---
 
 <Base title={m.title} description={m.description} bodyClass={m.bodyClass}>
   <HeroCTA {...hero00.props} />
-  <FaqsContent />
+  <article class="post">
+    <div class="grid">
+      <div class="container">
+        <section class="PageWithSideMenu" g-component="PageWithSideMenu" g-options="null">
+          <nav class="PageWithSideMenu__menu">
+            <header class="PageWithSideMenu__menu__header">
+              <h3 aria-level="2">Support</h3>
+            </header>
+            <ul id="menu-support-side-menu" class="menu">
+              {menuItems.map((item) => (
+                <li class={item.current ? 'current_page_item' : undefined}>
+                  <a href={item.href} aria-current={item.current ? 'page' : undefined}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <div class="PageWithSideMenu__content">
+            <FaqsContent />
+          </div>
+        </section>
+      </div>
+    </div>
+  </article>
 </Base>
